@@ -1,0 +1,56 @@
+{
+  "name": "motion-director",
+  "private": false,
+  "version": "0.1.0",
+  "description": "Local-First AI Motion Video Director Plugin & Skill (Antigravity, Claude Code, Cursor): render 1080p 60fps promo & social short MP4s with neural voiceover, word-synced subtitles, live Retina webpage 3D zoom, and auto-ducked procedural stereo music via Remotion.",
+  "keywords": [
+    "ai-skill",
+    "antigravity-plugin",
+    "claude-code-skill",
+    "cursor-skill",
+    "remotion",
+    "video-generator",
+    "motion-graphics",
+    "edge-tts",
+    "procedural-audio",
+    "local-first"
+  ],
+  "license": "MIT",
+  "author": "wricke",
+  "homepage": "https://github.com/wricke/motion-director#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wricke/motion-director.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wricke/motion-director/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render:demo": "node skills/motion-director/scripts/render-video.mjs --storyboard examples/purepaste-storyboard.json --out out/purepaste-promo.mp4",
+    "render:arch": "node skills/motion-director/scripts/render-video.mjs --storyboard examples/purepaste-architecture-demo.json --out out/purepaste-arch.mp4",
+    "render:xhs": "node skills/motion-director/scripts/render-video.mjs --storyboard examples/iphone18-promax-xhs.json --out out/iphone18-xhs.mp4",
+    "install:plugin": "node scripts/install-plugin.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.552",
+    "@remotion/cli": "4.0.552",
+    "@remotion/renderer": "4.0.552",
+    "lucide-react": "^0.468.0",
+    "msedge-tts": "^2.1.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.552"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.6.3"
+  }
+}

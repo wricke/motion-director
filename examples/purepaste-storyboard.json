@@ -1,0 +1,87 @@
+{
+  "title": "PurePaste v0.1.0 Voiceover Launch Promo",
+  "theme": "linear-dark",
+  "aspectRatio": "16:9",
+  "fps": 60,
+  "bpm": 124,
+  "musicMood": "cyber-drive",
+  "voice": "zh-tech-male",
+  "voiceRate": "+10%",
+  "showSubtitles": true,
+  "scenes": [
+    {
+      "type": "hook-kinetic",
+      "durationInFrames": 150,
+      "narration": "每次复制 PDF 论文或网页表格，你的剪贴板是不是总在一秒破防？",
+      "badge": "OPEN SOURCE · LOCAL-FIRST UTILITY",
+      "headlineWords": ["你的剪贴板，", "每天都在", "悄悄抓狂？"],
+      "highlightWord": "悄悄抓狂？",
+      "subheadline": "PDF 诡异断行 · 几十字符追踪长链 · AI 表格粘进 Excel 全乱套"
+    },
+    {
+      "type": "pain-chaos",
+      "durationInFrames": 165,
+      "narration": "满屏诡异断行、冗长的追踪尾巴、粘进 Excel 全挤成一格？按一下快捷键，瞬间秒洗！",
+      "title": "三大高频格式灾难，一键终结",
+      "pains": [
+        {
+          "tag": "PDF 论文硬断行",
+          "messySample": "大 语 言 模 型 relies on\nself-\nattention and workﬂow\narchitec-\ntures..."
+        },
+        {
+          "tag": "分享链接追踪尾巴",
+          "messySample": "https://bilibili.com/video/BV1x?\nspm_id_from=333.999&\nvd_source=9f8e7d6c5b..."
+        },
+        {
+          "tag": "AI 表格粘 Excel 串行",
+          "messySample": "| 方案 | 体积 | 内存 |\n| :--- | :---: | :---: |\n全挤进 A1 单元格无法分列"
+        }
+      ],
+      "strikeLabel": "Alt + Shift + C 瞬间秒洗！"
+    },
+    {
+      "type": "live-transform",
+      "durationInFrames": 210,
+      "narration": "百分之百本地离线净化，不仅能智能拼好论文断行，还能把大模型表格直接写成 Excel 原生多列格式。",
+      "badge": "100% 本地毫秒级离线净化 · 0 字节上传",
+      "windowTitle": "PurePaste — Smart Clipboard Purifier",
+      "actionPill": "✓ 已写入双通道剪贴板",
+      "beforeLabel": "原始脏剪贴板输入",
+      "beforeLines": [
+        "【干货】https://item.taobao.com/item.htm?id=7890&spm=a21n57.1&bxsign=9988",
+        "在 双 栏 PDF 论 文 中 trans-",
+        "former 经 常 断 行 。",
+        "| 模型 | 体积 | -> 直接粘 Excel 乱码"
+      ],
+      "afterLabel": "净化后直粘输出 (Excel / 飞书 / Markdown)",
+      "afterLines": [
+        "https://item.taobao.com/item.htm?id=7890",
+        "在双栏 PDF 论文中 transformer 经常断行。",
+        "TSV + 原生 HTML <table> 双格式直粘分列！",
+        "内置纯本地撤回历史，随时一键恢复原文"
+      ]
+    },
+    {
+      "type": "metric-shock",
+      "durationInFrames": 180,
+      "narration": "基于 Rust 与 Tauri 极限优化，安装包仅有 1.06 兆，比传统桌面工具小了一百三十多倍！",
+      "eyebrow": "RUST + TAURI V2 EXTREME LTO",
+      "headline": "比传统桌面工具小 136 倍",
+      "legacyLabel": "传统 Electron 套壳工具",
+      "legacyValue": 145,
+      "heroLabel": "PurePaste Windows 托盘安装包",
+      "heroValue": 1.06,
+      "unit": "MB",
+      "caption": "常驻系统托盘 · 零联网零遥测 · Windows / macOS / Linux 三端齐发"
+    },
+    {
+      "type": "cta-finale",
+      "durationInFrames": 195,
+      "narration": "这就是 PurePaste 净贴，完全开源免费，现在就去 GitHub 下载体验吧！",
+      "brandName": "PurePaste 净贴",
+      "tagline": "学生读论文 · 打工人贴表格 · 程序员转数据的必备微工具",
+      "commandOrUrl": "github.com/wricke/purepaste",
+      "badges": ["MIT Open Source", "1.06 MB .exe", "Web / PWA 在线即用"]
+    }
+  ]
+}

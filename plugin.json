@@ -1,0 +1,12 @@
+{
+  "name": "motion-director",
+  "displayName": "Motion Director",
+  "version": "0.1.0",
+  "description": "AI Motion Video Director workflow: turn any codebase, product, or script into a 1080p 60fps launch promo MP4 with neural voiceover narration, dynamic captions, and auto-ducked stereo electronic music locally via Remotion.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "帮我为当前项目制作一条 15 秒 1080p 60fps 高燃产品发布宣传片 (.mp4)",
+    "把这段产品卖点改编成 9:16 竖屏小红书/抖音节奏卡点动效短视频并在本地渲染",
+    "用 Apple 极简白底主题为我的开源仓库生成一条带数据对比冲击动效的演示视频"
+  ]
+}

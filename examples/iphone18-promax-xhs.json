@@ -1,0 +1,93 @@
+{
+  "title": "iPhone 18 Pro Max 发布会小红书竖屏速览",
+  "theme": "apple-light",
+  "aspectRatio": "9:16",
+  "fps": 60,
+  "bpm": 126,
+  "musicMood": "upbeat-launch",
+  "voice": "zh-warm-female",
+  "voiceRate": "+12%",
+  "showSubtitles": true,
+  "scenes": [
+    {
+      "type": "hook-kinetic",
+      "durationInFrames": 150,
+      "narration": "熬夜看完苹果发布会！iPhone 18 Pro Max 终于把灵动岛彻底藏进屏下了！",
+      "badge": "APPLE EVENT · 秋季新品速报",
+      "headlineWords": ["iPhone 18", "Pro Max", "真全面屏登场"],
+      "highlightWord": "Pro Max",
+      "subheadline": "零挖孔屏下 Face ID · 2nm A20 Pro · 5600mAh 硅碳大电池"
+    },
+    {
+      "type": "bento-features",
+      "durationInFrames": 210,
+      "narration": "6.9 寸零挖孔真全面屏，首发 2 纳米 A20 Pro 芯片，双潜望十倍光变，外加 5600 毫安超大电池！",
+      "headline": "四大王炸升级，一次看懂",
+      "cards": [
+        {
+          "tag": "DISPLAY",
+          "title": "6.9 寸屏下真全面屏",
+          "desc": "全视网膜 XDR 零挖孔正面，户外峰值亮度飙至 3500 尼特",
+          "accent": "primary"
+        },
+        {
+          "tag": "2NM SILICON",
+          "title": "首发 A20 Pro 旗舰芯片",
+          "desc": "台积电 2nm 制程 + 16GB 统一内存，功耗直降 30%",
+          "accent": "secondary"
+        },
+        {
+          "tag": "PRO CAMERA",
+          "title": "双 48MP 可变光圈潜望",
+          "desc": "支持 10 倍光学无损变焦与 8K 120帧杜比空间视频",
+          "accent": "amber"
+        },
+        {
+          "tag": "BATTERY",
+          "title": "5600mAh 硅碳负极电池",
+          "desc": "视频续航突破 39 小时，有线快充首次拉满 45W",
+          "accent": "emerald"
+        }
+      ]
+    },
+    {
+      "type": "metric-shock",
+      "durationInFrames": 180,
+      "narration": "得益于 2 纳米工艺，端侧 AI 算力直接翻倍飙到 85 TOPS，离线跑多模态大模型零延迟。",
+      "eyebrow": "APPLE INTELLIGENCE · ON-DEVICE NPU",
+      "headline": "端侧 AI 算力暴涨 123%",
+      "legacyLabel": "上代 A19 Pro 神经引擎",
+      "legacyValue": 38,
+      "heroLabel": "A20 Pro (2nm 新架构)",
+      "heroValue": 85,
+      "unit": "TOPS",
+      "caption": "全本地隐私计算 · 实时屏幕理解与修图秒出"
+    },
+    {
+      "type": "trend-chart",
+      "durationInFrames": 180,
+      "narration": "对比近五代 Pro Max 机型，今年堪称苹果近五年跨度最大的一次换代。",
+      "eyebrow": "5-YEAR SILICON LEAP",
+      "headline": "历代 Pro Max 算力跃迁",
+      "unit": "T",
+      "peakBadge": "⚡ 跨代算力翻倍",
+      "points": [
+        { "label": "14PM", "value": 17 },
+        { "label": "15PM", "value": 35 },
+        { "label": "16PM", "value": 38 },
+        { "label": "17PM", "value": 45 },
+        { "label": "18PM", "value": 85 }
+      ],
+      "caption": "台积电 2nm 节点红利全面释放"
+    },
+    {
+      "type": "cta-finale",
+      "durationInFrames": 180,
+      "narration": "256G 起售价依然维持九千九百九十九元，没有涨价！这波牙膏挤爆，你会首发冲吗？",
+      "brandName": "iPhone 18 Pro Max",
+      "tagline": "冰川钛白 · 星宇钛黑 · 沙漠钛金｜本周五晚 8 点开启预购",
+      "commandOrUrl": "RMB 9,999 起 (256GB)",
+      "badges": ["屏下真全面屏", "5600mAh 续航王", "评论区聊聊冲不冲"]
+    }
+  ]
+}

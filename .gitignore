@@ -1,0 +1,7 @@
+node_modules
+out
+public/generated-*.wav
+public/generated-*.mp3
+public/generated-shot-*
+*.local
+.DS_Store

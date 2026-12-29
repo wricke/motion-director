@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  typecheck-and-synth:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22.x
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: TypeScript typecheck
+        run: npm run typecheck
+
+      - name: Smoke-test stereo DSP BGM synthesizer & plugin installer
+        run: |
+          node -e "import('./skills/motion-director/scripts/synth-bgm.mjs').then(m => m.synthesizePromoSoundtrack({ durationSec: 4, bpm: 124, mood: 'cyber-drive', transitionTimesSec: [2], popTimesSec: [0.5, 2.5], speechSegmentsSec: [{ startSec: 0.4, endSec: 1.8 }], outPath: 'public/generated-test.wav' }))"
+          npm run install:plugin

@@ -1,0 +1,89 @@
+{
+  "title": "PurePaste Architecture & Live UI Deep-Dive",
+  "theme": "cyber-emerald",
+  "aspectRatio": "16:9",
+  "fps": 60,
+  "bpm": 124,
+  "musicMood": "minimal-tech",
+  "voice": "zh-tech-male",
+  "voiceRate": "+10%",
+  "showSubtitles": true,
+  "scenes": [
+    {
+      "type": "screenshot-showcase",
+      "durationInFrames": 210,
+      "narration": "来看真实线上界面：选中大模型表格，右侧瞬间渲染出结构化网格，可直接粘贴进 Excel 分列。",
+      "badge": "LIVE RETINA CAPTURE · 3D CAMERA ZOOM",
+      "headline": "真实产品界面 · 3D 镜头推进特写",
+      "windowTitle": "https://wricke.github.io/purepaste/",
+      "captureUrl": "https://wricke.github.io/purepaste/",
+      "captureClickText": "AI 表格转 Excel",
+      "focusPoint": {
+        "xPercent": 74,
+        "yPercent": 56,
+        "zoom": 1.62,
+        "callout": "原生四列网格实时预览"
+      }
+    },
+    {
+      "type": "architecture-flow",
+      "durationInFrames": 210,
+      "narration": "底层采用四段式纯本地流水线：从脏数据嗅探、语法树重排，到双通道同时写回系统剪贴板。",
+      "eyebrow": "100% LOCAL PIPELINE ARCHITECTURE",
+      "headline": "毫秒级双通道净化引擎架构",
+      "nodes": [
+        {
+          "tag": "01 CAPTURE",
+          "title": "系统剪贴板嗅探",
+          "subtitle": "托盘快捷键 / 静默监听",
+          "accent": "amber"
+        },
+        {
+          "tag": "02 CLASSIFY",
+          "title": "多模态格式识别",
+          "subtitle": "PDF断行 · 追踪链 · 表格",
+          "accent": "secondary"
+        },
+        {
+          "tag": "03 TRANSFORM",
+          "title": "无损语法树重排",
+          "subtitle": "连字符保护 · 大整数保真",
+          "accent": "primary"
+        },
+        {
+          "tag": "04 DUAL WRITE",
+          "title": "TSV + HTML 写回",
+          "subtitle": "Excel 与飞书原生分列",
+          "accent": "emerald"
+        }
+      ],
+      "footerNote": "全程本机内存运算 < 1.2ms · 0 外部请求 · 随时一键撤回原文"
+    },
+    {
+      "type": "trend-chart",
+      "durationInFrames": 195,
+      "narration": "告别每天手动删空格、修表格的重复劳动，一个月下来能为你省下整整三小时高频专注时间。",
+      "eyebrow": "PRODUCTIVITY COMPOUNDING",
+      "headline": "累计节省格式折腾时间曲线",
+      "unit": "分",
+      "peakBadge": "⚡ 每月净省 180+ 分钟",
+      "points": [
+        { "label": "第 1 天", "value": 8 },
+        { "label": "第 1 周", "value": 42 },
+        { "label": "第 2 周", "value": 88 },
+        { "label": "第 3 周", "value": 135 },
+        { "label": "第 1 月", "value": 185 }
+      ],
+      "caption": "装上即忘的系统托盘微工具 · 每天高频触发数十次"
+    },
+    {
+      "type": "cta-finale",
+      "durationInFrames": 180,
+      "narration": "所有画面、图表与配音均由 Motion Director 在你本机免费合成！",
+      "brandName": "Motion Director",
+      "tagline": "真实网页截屏特写 · 动态架构流图 · 增长曲线 · 真人配音一键成片",
+      "commandOrUrl": "wricke.github.io/purepaste",
+      "badges": ["100% 本地免费", "1080p 60fps", "9 大电影级镜头"]
+    }
+  ]
+}
